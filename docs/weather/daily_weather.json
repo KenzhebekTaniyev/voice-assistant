@@ -1,0 +1,198 @@
+[
+  {
+    "timestamp": "2025-07-21T18:00:34.566981",
+    "city": "Almaty",
+    "weather": {
+      "coord": {
+        "lon": 76.95,
+        "lat": 43.25
+      },
+      "weather": [
+        {
+          "id": 802,
+          "main": "Clouds",
+          "description": "scattered clouds",
+          "icon": "03n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 21.95,
+        "feels_like": 21.11,
+        "temp_min": 21.95,
+        "temp_max": 21.95,
+        "pressure": 1011,
+        "humidity": 35,
+        "sea_level": 1011,
+        "grnd_level": 887
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2,
+        "deg": 180
+      },
+      "clouds": {
+        "all": 40
+      },
+      "dt": 1753120051,
+      "sys": {
+        "type": 1,
+        "id": 8818,
+        "country": "KZ",
+        "sunrise": 1753054256,
+        "sunset": 1753107954
+      },
+      "timezone": 18000,
+      "id": 1526384,
+      "name": "Almaty",
+      "cod": 200
+    }
+  },
+  {
+    "timestamp": "2025-07-21T17:57:41.154692",
+    "city": "Almaty",
+    "weather": {
+      "coord": {
+        "lon": 76.95,
+        "lat": 43.25
+      },
+      "weather": [
+        {
+          "id": 802,
+          "main": "Clouds",
+          "description": "scattered clouds",
+          "icon": "03n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 21.95,
+        "feels_like": 21.11,
+        "temp_min": 21.95,
+        "temp_max": 21.95,
+        "pressure": 1011,
+        "humidity": 35,
+        "sea_level": 1011,
+        "grnd_level": 887
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2,
+        "deg": 180
+      },
+      "clouds": {
+        "all": 40
+      },
+      "dt": 1753120375,
+      "sys": {
+        "type": 1,
+        "id": 8818,
+        "country": "KZ",
+        "sunrise": 1753054256,
+        "sunset": 1753107954
+      },
+      "timezone": 18000,
+      "id": 1526384,
+      "name": "Almaty",
+      "cod": 200
+    }
+  },
+  {
+    "timestamp": "2025-07-21T18:04:07.446010",
+    "city": "Almaty",
+    "weather": {
+      "coord": {
+        "lon": 76.95,
+        "lat": 43.25
+      },
+      "weather": [
+        {
+          "id": 802,
+          "main": "Clouds",
+          "description": "scattered clouds",
+          "icon": "03n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 21.95,
+        "feels_like": 21.11,
+        "temp_min": 21.95,
+        "temp_max": 21.95,
+        "pressure": 1011,
+        "humidity": 35,
+        "sea_level": 1011,
+        "grnd_level": 887
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2,
+        "deg": 180
+      },
+      "clouds": {
+        "all": 40
+      },
+      "dt": 1753120591,
+      "sys": {
+        "type": 1,
+        "id": 8818,
+        "country": "KZ",
+        "sunrise": 1753054256,
+        "sunset": 1753107954
+      },
+      "timezone": 18000,
+      "id": 1526384,
+      "name": "Almaty",
+      "cod": 200
+    }
+  },
+  {
+    "timestamp": "2025-07-21T18:05:05.945864",
+    "city": "Almaty",
+    "weather": {
+      "coord": {
+        "lon": 76.95,
+        "lat": 43.25
+      },
+      "weather": [
+        {
+          "id": 802,
+          "main": "Clouds",
+          "description": "scattered clouds",
+          "icon": "03n"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 21.95,
+        "feels_like": 21.11,
+        "temp_min": 21.95,
+        "temp_max": 21.95,
+        "pressure": 1011,
+        "humidity": 35,
+        "sea_level": 1011,
+        "grnd_level": 887
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2,
+        "deg": 180
+      },
+      "clouds": {
+        "all": 40
+      },
+      "dt": 1753120591,
+      "sys": {
+        "type": 1,
+        "id": 8818,
+        "country": "KZ",
+        "sunrise": 1753054256,
+        "sunset": 1753107954
+      },
+      "timezone": 18000,
+      "id": 1526384,
+      "name": "Almaty",
+      "cod": 200
+    }
+  }
+]

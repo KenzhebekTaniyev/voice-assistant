@@ -1,0 +1,5 @@
+gradio
+requests
+torch
+openai-whisper
+gTTS

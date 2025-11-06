@@ -1,0 +1,81 @@
+version: '3.8'
+
+services:
+  airflow:
+    build:
+      context: ./airflow
+      dockerfile: Dockerfile
+    container_name: airflow-weather
+    restart: always
+    env_file:
+      - .env
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./docs/weather:/opt/airflow/docs/weather
+      - ./airflow/requirements.txt:/requirements.txt
+    ports:
+      - '8080:8080'
+    depends_on:
+      - kafka
+    command: >
+      bash -c "airflow db init && \
+                airflow users create --username admin --password admin \
+                --firstname Admin --lastname User \
+                --role Admin --email admin@example.com && \
+                airflow webserver & airflow scheduler"
+
+  kafka:
+    image: redpandadata/redpanda:v24.3.18
+    container_name: kafka
+    command:
+      - redpanda
+      - start
+      - --overprovisioned
+      - --smp 1
+      - --memory 1G
+      - --reserve-memory 0M
+    ports:
+      - '9092:9092'
+    volumes:
+      - redpanda_data:/var/lib/redpanda/data
+
+  rag_service:
+    build:
+      context: ./rag_service
+      dockerfile: Dockerfile
+    container_name: rag_service
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./docs/processed:/app/docs/processed
+      - ./docs/chunks:/app/docs/chunks
+    ports:
+      - '8001:8001'
+    depends_on:
+      - kafka
+
+  gradio-ui:
+    build:
+      context: ./gradio-ui
+    container_name: gradio-ui
+    ports:
+      - "7860:7860"
+    depends_on:
+      - rag_service
+    environment:
+      RAG_BACKEND_URL: http://rag_service:8001/query
+    # gpus: 'all'
+
+
+volumes:
+  redpanda_data:
+
+networks:
+  default:
+    name: voiceassistant_default
+
+
